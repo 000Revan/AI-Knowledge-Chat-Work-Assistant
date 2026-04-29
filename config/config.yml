@@ -1,0 +1,34 @@
+#chroma
+#向量存储表名
+collection_name: agent
+#索引表名
+persist_directory: chroma_db
+#搜索数量
+k: 3
+#数据存储路径
+data_path: data\knowledge
+#md5存储路径
+md5_hex_path: data\md5.text
+#允许上传的文件类型
+allow_knowledge_file_type: ["pdf","txt","csv","docx","xlsx"]
+#分块大小
+chunk_size: 200
+#分块重叠
+chunk_overlap: 20
+#分块分隔符
+separators: [ "\n\n","\n",".","!","?","。","，","！","？"," ","" ]
+
+
+#rag
+chat_model_name: qwen3-max
+embedding_model_name: text-embedding-v4
+
+#agent
+external_data_path: data/external/records.csv
+
+#prompt
+base_prompt_path : prompts/base_prompt.txt
+rag_summarize_prompt_path : prompts/rag_summarize.txt
+chat_prompt_path : prompts/chat_prompt.txt
+work_prompt_path : prompts/work_prompt.txt
+model_select_prompt_path : prompts/model_select_prompt.txt
